@@ -1,0 +1,17 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  font-family: 'Times New Roman', Times, serif;
+}
+.cabeca {
+  text-align: center;
+  background-color: rgb(226, 20, 119);
+  color: snow;
+  margin: 0;
+  padding: 30px;
+  .eita{background-color:  rgb(198, 4, 98); border-radius: 30px; padding: 30px;}
+}
+main{ background-color:  rgb(253, 54, 150); color: aliceblue ; h2{text-align: center;}
+nav{ background-color: rgb(245, 118, 179); max-height: 200%; color: aliceblue; height: 380px ;}}
+ .pezao{ background-color: rgb(170, 6, 85); color: aliceblue; text-align: center; font: size 70px; padding: 30px;}

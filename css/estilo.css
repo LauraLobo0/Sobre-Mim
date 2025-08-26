@@ -1,0 +1,101 @@
+* {
+  margin: 0;
+  padding: 0;
+  font-family: 'Times New Roman', Times, serif;
+}
+
+/* Cabeçalho */
+.cabeca {
+  text-align: center;
+  background-color: rgb(226, 20, 119);
+  color: snow;
+  margin: 0;
+  padding: 30px;
+}
+
+.cabeca h1 {
+  
+  font-size: 60px;
+}
+
+.cabeca div {
+  background-color: rgb(190, 4, 94);
+  padding: 40px;
+  
+  border-radius: 40px;}
+
+/* Corpo principal */
+main {
+  background-color: rgb(209, 0, 101);
+  padding: 50px;
+}
+
+/* Container */
+.container {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin: 40px auto;
+}
+
+/* Caixas d1 e d2 */
+.d1, .d2 {
+  background-color: white;
+  color: rgb(212, 10, 128);
+  border-radius: 20px;
+  text-align: center;
+  padding: 30px;
+  box-sizing: border-box;
+}
+
+.d1 {
+  width: 250px;
+  height: 450px;
+}
+
+.d2 {
+  width: 250px;
+  height: 450px;
+}
+
+/* Listas */
+.d1 ul, .d2 ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.d1 a, .d2 a {
+  color: rgb(125, 15, 77);
+  text-decoration: none;
+}
+
+/* Caixa d3 */
+.d3 {
+  background-color: white;
+  color: rgb(212, 10, 128);
+  border-radius: 20px;
+  text-align: center;
+  padding: 30px;
+  margin: 20px auto;
+  max-width: 70%;
+}
+
+/* Galeria de fotos */
+.fotos {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: nowrap; /* impede que quebrem linha */
+  margin-top: 20px;
+}
+
+.fotos img {
+  width: 300px;
+  height: auto;
+  border-radius: 10px;
+  display: block;
+}
+
+    .pezao{ background-color: rgb(170, 6, 85); color: aliceblue; text-align: center; font: size 70px; padding: 30px;}
